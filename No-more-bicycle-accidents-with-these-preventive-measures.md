@@ -1,3 +1,5 @@
+<p><img alt="Bicycle accidents" src="https://i.ytimg.com/vi/z8WU7lRpaYA/maxresdefault.jpg" style="width: 1000px; height: 563px;" /></p>
+
 <p><a href="https://www.victimslawyer.com/cyclist-to-motorist-communication-a-way-to-prevent-accidents">Bicycle accidents</a> are raging like wildfire. As per National Highway Traffic Safety Administration&rsquo;s (NHTSA) 2015 data, cyclist casualties increased by 12.2% than the previous year.</p>
 
 <p>Though all bicyclists are prone to accidents when encountered with a motorist, some researchers stated that:</p>
