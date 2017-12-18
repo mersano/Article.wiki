@@ -1,6 +1,6 @@
 <p>In the present web-enabled world, people of United Kingdom (UK) trust online platforms for their financial planning, financial advice and for availing the best financial products available with banks and other private lending companies. This is evident from <a href="https://www.finance.co.uk">finance.co.uk</a>, which give one of the latest and the best financial information to the needy customers. This kind of website is helpful for salaried people and for business customers of UK. There are various reasons, why people trust one single platform for financial product comparison.</p>
 
-<p><img alt="finance" src="http://www.ccsu.edu/finance/images/contentBanner.jpg" style="width: 930px; height: 420px;" /></p>
+<p><img alt="finance" src="http://www.taiyo-finance.eu/wp-content/uploads/2017/06/finance-puzzle.jpg" style="width: 1000px; height: 500px;" /></p>
 
 <h2><strong>Tendency to have One Credit Card</strong></h2>
 
