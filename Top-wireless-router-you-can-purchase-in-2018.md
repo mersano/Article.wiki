@@ -1,4 +1,4 @@
-<p>Choosing the right <a href="https://thewiredshopper.com/best-wireless-routers/" rel="dofollow">wireless router</a> depends on several factors. These factors are software and hardware characteristics such as reliability, durability and also on where and how it will be used. This review includes the best Wi-Fi routers for use at home and office.</p>
+<p>Choosing the right <a href="https://thewiredshopper.com/best-wireless-routers/" rel=""dofollow"">wireless router</a> depends on several factors. These factors are software and hardware characteristics such as reliability, durability and also on where and how it will be used. This review includes the best Wi-Fi routers for use at home and office.</p>
 
 <h2><strong>TP-Link Archer C7: Best ratio of price, reliability, and quality</strong></h2>
 
