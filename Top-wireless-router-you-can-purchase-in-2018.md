@@ -30,4 +30,4 @@
 
 <p>The router from the company Synology is a perfect solution for administrators of small offices. It transmits the wireless signal in two bands. It works without failures with the constant connection of a large number of devices enabling flexible and point-based program settings. It also provides a mechanism for hardware acceleration of data transmission.</p>
 
-<p><a href="http://developer.huawei.com/ict/en/site-ies/article/wan-fenliu">Smart WAN system</a> provides permanent access to the global network from two providers. Smart Connect solves the issue of connecting wireless modules operating in different bands - 2.4 and 5 Hz: they can work simultaneously without interfering with each other.</p>
+<a href="http://developer.huawei.com/ict/en/site-ies/article/wan-fenliu" rel="dofollow" target="_blank">Smart WAN system</a> provides permanent access to the global network from two providers. Smart Connect solves the issue of connecting wireless modules operating in different bands - 2.4 and 5 Hz: they can work simultaneously without interfering with each other.</p>
