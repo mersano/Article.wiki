@@ -10,7 +10,7 @@
 
 <p>In case, you happen not to know a thing about a Gantt chart, here is a brief explanation. A Gantt chart is a chart that has two axes. Along a vertical one, you put your tasks. A horizontal line represents a timeline where you put dates. Consequently, all your tasks have start and end dates. This gives a clear visualization of what is going on in a plan.</p>
 
-<p><img alt="image 1" src="https://s18.postimg.org/e36i6ndjd/image1.png" style="width: 1000px; height: 527px;" /></p>
+<p><img alt="image 1" src="https://www.romisys.com/assets/images/services/service4.jpg" style="width: 1000px; height: 527px;" /></p>
 
 <p>As a rule, professional Gantt chart software offers far more features than simple scheduling. They include but not limited to tasks progress, team collaboration, resource management, costs management, and many others.</p>
 
