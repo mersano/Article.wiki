@@ -1,4 +1,4 @@
-<p><img alt="image2" src="https://s18.postimg.org/oq0bc68ux/image2.jpg" style="width: 1000px; height: 555px;" /></p>
+<p><img alt="image2" src="http://www.bitenbyte.com/wp-content/uploads/2016/11/Software-development-projects-that-can-make-you-money-1200x675.jpg" style="width: 1000px; height: 555px;" /></p>
 
 <p>Whatever industry you are in, it is highly likely that you deal with projects. Even if you are a freelancer and have no connections with colleagues, departments, and clients, you need to plan and manage your personal tasks. On the contrary, on a large scale, there are always teams that work in close collaboration. This is the case of teamwork where participants have one aim &ndash; to successfully fulfil a project.</p>
 
