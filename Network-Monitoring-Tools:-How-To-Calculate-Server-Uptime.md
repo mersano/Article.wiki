@@ -1,0 +1,31 @@
+<p>Server downtime can cost you millions of dollars in losses depending on the size of your business. According to a <a href="http://blogs.gartner.com/andrew-lerner/2014/07/16/the-cost-of-downtime/">report by Gartner,</a> server downtime can cost $5600 per minute on average. But this could be more. At the low end, the downtime can cost about $140,000 per hour and $300,000 per hour on average. At the higher end, it could get as much as $540,000 per hour or more.</p>
+<p>In May 2017, <a href="https://www.reuters.com/article/us-britain-airports-heathrow-idUSKBN18P01O">a server downtime forced British Airways to cancel flights for more than 75,000 passengers</a> and reimbursed about $68 million, excluding the cost of hotel lodging for passengers. As if that was not enough, the company was confronted with a shocking 2.8% dip in the stock price of the parent company, IAG. The public relation disaster that arose from this server downtime incident is enough to force a company to go bankrupt. Fortunately, British Airways and the parent company- IAG is big enough to weather the storm. Your own company may not be so lucky. Even 2 minutes server downtime is enough to wreak havoc on your business.</p>
+<p>Server downtime is bad for business. You have to keep an eye on it 24/7 or outsource it to a professional company. Server downtime simply means that your server is not operational. There are millions of reasons why your server can experience downtime. Thus, it is always important to take proactive steps to either stop it from happening or minimize the impact. One of the ways to do this is to choose a company that can provide 100% uptime. In the real world, most providers will only promise 99.999% uptime which is as good as 100% uptime (depending on your needs). Perhaps, taking a look at how server uptime is calculated will give you an insight into the reason for this.</p>
+<p>&nbsp;<img src="https://i.ytimg.com/vi/sdtDZ5_J7zQ/maxresdefault.jpg" alt="Server Uptime" width="1000" height="563" /></p>
+<h2><strong>How Server Uptime And Downtime is Calculated</strong></h2>
+<p>A typical calculation for server uptime is given as follows:</p>
+<ul>
+<li>(Time in a given period - Downtime)<strong>/ </strong>Time in a given period</li>
+</ul>
+<p>Let's say that in a 30-day month, you only experienced server downtime 30 minutes in that month. Your calculation will look as follows:</p>
+<p>(43,200 minutes - 30 minutes)/ 43,200 minutes = 99.93%</p>
+<p>Thus, your server uptime for the month is 99.93%.</p>
+<h3><strong>A Look At Real Life Situation</strong></h3>
+<p>Most top <a href="https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/cloud-services/cloud-services-configuration-and-management-faq.md">cloud service</a> providers offer different options for server uptime. Let's say your provider guarantees a 99% uptime over a period of one year. This typically means that you could experience up to 3.65 days of downtime in the year. Split into months, you can get 7.2 hours downtime each month on that particular server. Unfortunately, some businesses are too critical that even a 7.2 hours downtime can mean massive losses. In that case, there are other options.</p>
+<p>In the tech world, 99% uptime is usually referred to as "two nines". This is because we also have five nines (99.999), six nines (99.9999) and so on. With 99.999% uptime guarantee, you can bring your server downtime down to just 5 minutes per year or a mere 26 seconds per month. Unfortunately, this will cost you more. In fact, as the "nines" increase, so does your cost. But on the bright side, you can ensure a minimal level of server downtime by choosing more nines.</p>
+<h3><strong>How To Choose An Appropriate Server</strong></h3>
+<p>With different options to choose from, it makes sense to choose a server based on the need of your application only. Take the British Airways for example or a website where customers book flights, talk to other pilots and stuffs like that, it makes more sense to go for the highest uptime guarantee available as any sort of downtime will cost the business a lot of inconveniences as well as losses. If your business will lose one million dollars or you will run into a huge public relations disaster as in the case of British Airways, then you'd have a business case for higher <a href="https://github.com/Unidata/xsede-jetstream/issues/246">server uptime availability</a>.</p>
+<p>On the other hand, if you have an application where people go to watch cute cat pictures or something of that nature, choosing higher availability server may not make much sense as you won't be able to recover your cost. Your goal should be to choose a provider that can guarantee an acceptable level of service within your budget. In most cases, the nature of the application you want to host on the server will determine the type of server you will need.</p>
+<h3><strong>What To Do?</strong></h3>
+<p>In recent years, top brands are using network monitoring tools such as Pingdom to check server uptime and to keep an eye on their server. With a network monitoring tool, you will get an alert immediately your server goes offline so you can take action immediately before it becomes critical.</p>
+<h3><strong>Other Advantages of Using Network Monitoring Tool</strong></h3>
+<ul>
+<li>Monitor your website from almost everywhere</li>
+<li>See systems that are about to crash and fix them before they turn into a downtime</li>
+<li>Get alerts when your server goes offline</li>
+<li>Monitor your bandwidth usage and saturation</li>
+<li>Get notified of site availability issues</li>
+<li>Keep on eye on activity spikes, low disk space, as well as memory usage</li>
+<li>See your historical data</li>
+</ul>
+<p>Server downtime is almost unavoidable. However, Pingdom lets you <a href="https://www.pingdom.com/product/uptime-monitoring/">check server uptime</a> and keep an eye on it so you can notice problems even before they occur. This lets you save time and cost in dealing with server downtime. With the right network monitoring tool, you can run your business without worrying too much about your server going offline.</p>
