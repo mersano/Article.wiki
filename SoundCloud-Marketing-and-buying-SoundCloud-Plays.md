@@ -35,7 +35,7 @@ Besides having a full-fledged website to promote songs, SoundCloud has recently 
 
 ## How to purchase 100% organic music tracks from SoundCloud? ##
 
-Every month, SoundCloud gets more than 170 million unique listeners. On the other hand, the platform receives a new audio in every 12 hours. The amazing musical success has stimulated musicians, audio companies, creators and audio engineers to showcase their hidden talent. The frenzy has triggered so many people to purchase SoundCloud plays and SoundCloud reports.
+Every month, SoundCloud gets more than 170 million unique listeners. On the other hand, the platform receives a new audio in every 12 hours. The amazing musical success has stimulated musicians, audio companies, creators and audio engineers to showcase their hidden talent. The frenzy has triggered so many people to purchase [SoundCloud plays (https://instant-famous.com/collections/soundcloud-plays/) and SoundCloud reports.
 
 ## What are the rules for buying the SoundCloud plays? ##
 
