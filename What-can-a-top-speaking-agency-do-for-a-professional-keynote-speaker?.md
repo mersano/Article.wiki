@@ -24,7 +24,7 @@ To keep pace with the times, speakers must constantly adapt and grow. Speaking a
 
 # Customized Marketing and Promotional Materials #
 
-For a professional speaker, customized marketing and promotional materials are essential to stand out from the crowd. Agencies provide their speakers with professional-level portfolios which contain video reels, speaker sheets and digital profiles. These help highlight the speaker's expertise and speaking skills, and attract interest from potential clients or event organizers.
+For a professional speaker, customized marketing and promotional materials are essential to stand out from the crowd. Agencies provide their speakers with professional-level portfolios which contain video reels, speaker sheets and [digital profiles](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5765898/). These help highlight the speaker's expertise and speaking skills, and attract interest from potential clients or event organizers.
 
 # Enhanced Online Presence and Digital Marketing #
 
