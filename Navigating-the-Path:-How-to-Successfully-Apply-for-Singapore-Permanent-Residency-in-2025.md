@@ -1,5 +1,7 @@
 <p>Singapore is considered one of the most attractive (in terms of living and working conditions) cities in the world. There is political stability, a strong economy, a clean environment, and international infrastructure. Being a multicultural society with a high level of living standards, it is no wonder that many expatriates desire Singapore as their permanent destination. Obtaining permanent residency (PR) is one of the most significant steps in this direction. In case you are interested in such a life-changing step, you will need to know how it works, who is eligible to repatriate to Jordan, and how to prepare.</p>
+
 ![image](https://i.ibb.co/Xf33QgDZ/Picture1.jpg)
+
 <h2><strong>Concept of Singapore PR Application Process</strong></h2>
 <p>To use the application, one should, beforehand, understand the basics of the functioning of PR in Singapore. The granting process is checked by the Immigration and Checkpoints Authority (ICA), which analyzes the candidates on their potential to contribute to the national economy and social life and future intentions to remain in the state. Thousands of individuals apply each year; however, very few get PR status. Therefore, careful preparation and a clear understanding of the <a href="https://www.one-visa.com/singapore-visa-resources/singapore-permanent-resident-pr-application/">Singapore PR application requirements 2025</a> are essential to maximize your chances of success.</p>
 <h2><strong>Who can apply as a PR in Singapore?</strong></h2>
